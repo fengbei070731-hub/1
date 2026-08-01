@@ -103,10 +103,10 @@
 
 ## 12. 当前任务完成标准
 
-- [ ] 能解释启动类作用
-- [ ] 能解释 `@RestController`
-- [ ] 能解释 `@GetMapping`
-- [ ] 能解释返回值如何变成 JSON
+- [x] 能解释启动类作用
+- [x] 能解释 `@RestController`
+- [x] 能解释 `@GetMapping`
+- [x] 能解释返回值如何变成 JSON
 
 ## 13. 当前任务不需要做什么
 
@@ -132,3 +132,14 @@
 1. 什么是组件扫描？
 2. 为什么启动类通常放在根包最上层？
 3. 如果把 Controller 放到扫描范围外，会发生什么？
+
+## 17. 本次验收记录
+
+- 验收结果：通过
+- 验收日期：2026-08-01
+- 验收项目：`D:\Coding\Code\reading-record-api`
+- 已确认能结合 `ReadingRecordApiApplication` 与 `HelloController` 解释：启动类触发组件扫描、Controller 被扫描注册为 Bean、`@GetMapping("/hello")` 建立请求映射
+- 已确认能说明浏览器访问 `/hello` 时，由 Tomcat 接收请求、Spring MVC 根据映射定位到 `hello()` 方法
+- 已确认能说明 `@RestController` 表示返回值直接进入 HTTP 响应体，而不是走视图渲染流程
+- 已确认能说明 `Map<String, String>` 最终由 `HttpMessageConverter` 序列化为 JSON 响应
+- 本轮验收中，已纠正“`@Controller` 直接返回 HTML”“`@RestController` 是访问视图并返回 JSON”这两个常见误解

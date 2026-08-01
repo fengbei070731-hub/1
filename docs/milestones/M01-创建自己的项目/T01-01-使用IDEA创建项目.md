@@ -241,12 +241,12 @@ reading-record-api/
 
 ## 12. 当前任务完成标准
 
-- [ ] 创建了独立项目 `reading-record-api`
-- [ ] 项目不在参考项目目录内
-- [ ] 已使用 JDK 17
-- [ ] 已选最小依赖 `Spring Web`
-- [ ] 能看到 `pom.xml` 和启动类
-- [ ] 没有提前添加数据库相关依赖
+- [x] 创建了独立项目 `reading-record-api`
+- [x] 项目不在参考项目目录内
+- [x] 已使用 JDK 17
+- [x] 已选最小依赖 `Spring Web`
+- [x] 能看到 `pom.xml` 和启动类
+- [x] 没有提前添加数据库相关依赖
 
 ## 13. 当前任务不需要做什么
 
@@ -273,3 +273,18 @@ reading-record-api/
 1. `Group` 和 `Artifact` 分别影响什么？
 2. 为什么一开始只选 `Spring Web`？
 3. 为什么不应该把学习项目创建在参考项目目录里？
+
+## 17. 本次验收记录
+
+- 验收结果：通过
+- 独立项目目录：`D:\Coding\Code\reading-record-api`
+- 已确认项目不在参考项目 `D:\Coding\Code\spring-petclinic-rest` 目录内，也不是其子目录
+- 已确认创建时使用 `JDK 17`
+- 已确认构建方式为 `Maven`，打包方式为 `Jar`
+- 已确认当前只选择最小依赖 `Spring Web`，未提前加入 `JPA`、`MySQL Driver`、`Validation`、`Security` 等后续依赖
+- 已确认基础结构完整：`pom.xml`、启动类 `ReadingRecordApiApplication`、`src/main/java`、`src/main/resources`、`src/test/java`、初始化测试类 `ReadingRecordApiApplicationTests`
+- 本次学习补充理解：
+  - `pom.xml` 是 Maven 项目的依赖清单和构建说明书，负责定义项目身份、依赖、构建和打包方式
+  - `Maven` 表示项目使用 Maven 管理依赖与构建流程
+  - `Jar` 表示项目后续默认产出可运行的 jar 包
+  - 当前阶段只保留最小骨架，有助于先跑通项目创建、结构确认和后续单步学习，避免把数据库、权限、安全等复杂度提前引入
